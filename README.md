@@ -21,6 +21,3 @@ This app allows users to attempt multiple-choice questions, track their score, a
 - **Tailwind CSS** for styling  
 - **JavaScript (ES6+)**
 
----
-
-## 📂 Project Structure
